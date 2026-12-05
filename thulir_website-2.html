@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#173f32">
+<title>THULIR | Grow Green, Gift Happiness</title>
+<style>
+:root{--green:#173f32;--green2:#2f6b4f;--cream:#fbf8ef;--gold:#c9a65b;--ink:#26352d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial, sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+header{background:var(--green);color:white;padding:15px 6%;display:flex;align-items:center;justify-content:space-between;gap:18px;position:sticky;top:0;z-index:10}
+.logo{font-family:Georgia,serif;font-size:29px;letter-spacing:4px;font-weight:bold}.logo small{display:block;font:10px Arial;letter-spacing:2px;color:#e8d9ae}
+nav{display:flex;gap:22px;align-items:center}nav a{color:white;text-decoration:none;font-size:14px}
+button,.btn{border:0;border-radius:30px;padding:11px 20px;background:var(--gold);color:#18382c;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
+.lang{background:transparent;border:1px solid #d9c58e;color:white;padding:8px 13px}
+.hero{padding:86px 7%;background:linear-gradient(115deg,rgba(15,54,40,.96),rgba(31,91,62,.83)),radial-gradient(circle at 80% 30%,#a9bd82,#173f32);color:white;min-height:430px;display:flex;align-items:center}
+.hero-inner{max-width:760px}.eyebrow{color:#e5cb86;letter-spacing:3px;text-transform:uppercase;font-size:12px;font-weight:bold}
+h1{font:clamp(42px,7vw,72px)/1.08 Georgia,serif;margin:14px 0 18px}h1 span{color:#e4cc8b}.hero p{font-size:18px;max-width:580px;color:#edf2e8}
+.hero .btn{margin-top:14px}.secondary{background:transparent;border:1px solid #e8d9ae;color:white;margin-left:8px}
+section{padding:68px 7%}.section-head{text-align:center;max-width:680px;margin:0 auto 35px}.section-head h2{font:36px Georgia,serif;color:var(--green);margin:0 0 8px}.section-head p{color:#66746b}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1100px;margin:auto}
+.card{background:white;border:1px solid #eee8d9;border-radius:18px;padding:25px;box-shadow:0 8px 24px #193d2810}
+.icon{font-size:36px}.card h3{font:22px Georgia,serif;color:var(--green);margin:10px 0 6px}.price{color:var(--green2);font-weight:bold}
+.price-band{background:#e9efdf;text-align:center;padding:30px 15px}.price-band strong{font:42px Georgia,serif;color:var(--green)}
+.about{background:#fff}.about-inner{max-width:950px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about-box{background:#edf1e5;border-radius:22px;padding:30px;font:24px Georgia,serif;color:var(--green)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px;margin:auto;text-align:center}.step{padding:20px}
+.contact{background:var(--green);color:white;text-align:center}.contact h2{font:38px Georgia,serif}.contact p{color:#e4eadf}.contact .btn{margin-top:10px}
+footer{background:#102d24;color:#d9e3d9;text-align:center;padding:22px;font-size:13px}
+.float{position:fixed;right:18px;bottom:18px;background:#20a45a;color:white;padding:13px 18px;border-radius:30px;text-decoration:none;font-weight:bold;box-shadow:0 5px 18px #0003;z-index:20}
+@media(max-width:760px){header{flex-wrap:wrap}nav{order:3;width:100%;justify-content:center;gap:14px;flex-wrap:wrap}nav a{font-size:12px}.hero{padding:65px 7%;min-height:390px}.cards{grid-template-columns:1fr}.about-inner{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.secondary{margin:10px 0 0 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">THULIR<small>GROW GREEN • GIFT HAPPINESS</small></div>
+  <nav><a href="#home" data-en="Home" data-ta="முகப்பு">Home</a><a href="#products" data-en="Our Gifts" data-ta="பரிசுப் பொருட்கள்">Our Gifts</a><a href="#about" data-en="About" data-ta="எங்களைப் பற்றி">About</a><a href="#contact" data-en="Contact" data-ta="தொடர்பு">Contact</a></nav>
+  <button class="lang" id="language">தமிழ்</button>
+</header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div class="eyebrow" data-en="Thoughtful gifts • Greener celebrations" data-ta="அன்பான பரிசுகள் • பசுமையான கொண்டாட்டங்கள்">Thoughtful gifts • Greener celebrations</div>
+<h1 data-en="Every gift has a <span>green</span> beginning." data-ta="ஒவ்வொரு பரிசிலும் ஒரு <span>பசுமையான</span> தொடக்கம்.">Every gift has a <span>green</span> beginning.</h1>
+<p data-en="Make your special moments meaningful with plant-based return gifts, seed pencils, seed pens and thoughtfully customised hampers." data-ta="செடிகள், விதை பென்சில்கள், விதை பேனாக்கள் மற்றும் தனிப்பயன் பரிசுத் தொகுப்புகள் மூலம் உங்கள் மகிழ்ச்சியான தருணங்களை அர்த்தமுள்ளதாக மாற்றுங்கள்.">Make your special moments meaningful with plant-based return gifts, seed pencils, seed pens and thoughtfully customised hampers.</p>
+<a class="btn" href="#products" data-en="Explore our gifts" data-ta="பரிசுகளைப் பாருங்கள்">Explore our gifts</a>
+<a class="btn secondary" href="https://wa.me/919361820212?text=Hello%20Thulir%2C%20I%20would%20like%20to%20enquire%20about%20your%20gifts." data-en="Enquire on WhatsApp" data-ta="WhatsApp மூலம் விசாரிக்க">Enquire on WhatsApp</a>
+</div></section>
+<div class="price-band"><div data-en="Thoughtful return gifts" data-ta="அர்த்தமுள்ள ரிட்டர்ன் கிஃப்ட்ஸ்">Thoughtful return gifts</div><strong data-en="Starting from ₹22" data-ta="₹22 முதல்">Starting from ₹22</strong><div data-en="Customisation available for your special occasions" data-ta="உங்கள் சிறப்பு நிகழ்வுகளுக்கு தனிப்பயனாக்கம் உண்டு">Customisation available for your special occasions</div></div>
+<section id="products"><div class="section-head"><h2 data-en="Gifts that grow happiness" data-ta="மகிழ்ச்சியை வளர்க்கும் பரிசுகள்">Gifts that grow happiness</h2><p data-en="Explore meaningful gifting ideas for weddings, birthdays, housewarmings, baby showers, school events and festive celebrations." data-ta="திருமணம், பிறந்தநாள், புதுமனை புகுவிழா, வளைகாப்பு, பள்ளி நிகழ்வுகள் மற்றும் பண்டிகைகளுக்கான அழகான பரிசுகள்.">Explore meaningful gifting ideas for weddings, birthdays, housewarmings, baby showers, school events and festive celebrations.</p></div>
+<div class="cards">
+<article class="card"><div class="icon">🪴</div><h3 data-en="Plant Return Gifts" data-ta="செடி ரிட்டர்ன் கிஃப்ட்ஸ்">Plant Return Gifts</h3><p data-en="Little plants in thoughtful bags, pots and customised packaging." data-ta="அழகான பைகள், தொட்டிகள் மற்றும் தனிப்பயன் பேக்கிங்கில் சிறிய செடிகள்.">Little plants in thoughtful bags, pots and customised packaging.</p></article>
+<article class="card"><div class="icon">✏️</div><h3 data-en="Seed Pencils" data-ta="விதை பென்சில்கள்">Seed Pencils</h3><p data-en="Standard: ₹9 • Customised: ₹19 per piece." data-ta="சாதாரணம்: ₹9 • தனிப்பயன்: ஒரு பென்சில் ₹19.">Standard: ₹9 • Customised: ₹19 per piece.</p><div class="price">₹9 / ₹19</div></article>
+<article class="card"><div class="icon">🖊️</div><h3 data-en="Seed Pens" data-ta="விதை பேனாக்கள்">Seed Pens</h3><p data-en="Standard: ₹12 • Customised: ₹22 per piece." data-ta="சாதாரணம்: ₹12 • தனிப்பயன்: ஒரு பேனா ₹22.">Standard: ₹12 • Customised: ₹22 per piece.</p><div class="price">₹12 / ₹22</div></article>
+<article class="card"><div class="icon">🌱</div><h3 data-en="Seed Balls" data-ta="விதை உருண்டைகள்">Seed Balls</h3><p data-en="A tiny gift with the promise of something beautiful growing." data-ta="அழகாக வளரப்போகும் ஒரு சிறிய பசுமைப் பரிசு.">A tiny gift with the promise of something beautiful growing.</p></article>
+<article class="card"><div class="icon">💌</div><h3 data-en="Seed Paper Invitations" data-ta="விதை காகித அழைப்பிதழ்கள்">Seed Paper Invitations</h3><p data-en="A memorable invitation that can be planted after the celebration." data-ta="விழாவிற்குப் பிறகு மண்ணில் விதைக்கக்கூடிய நினைவான அழைப்பிதழ்.">A memorable invitation that can be planted after the celebration.</p></article>
+<article class="card"><div class="icon">🎁</div><h3 data-en="Custom Hampers & Chocolates" data-ta="தனிப்பயன் ஹாம்பர்கள் மற்றும் சாக்லேட்கள்">Custom Hampers & Chocolates</h3><p data-en="Personalised gift combos for every celebration and budget." data-ta="ஒவ்வொரு கொண்டாட்டத்திற்கும் பட்ஜெட்டிற்கும் ஏற்ற தனிப்பயன் பரிசுத் தொகுப்புகள்.">Personalised gift combos for every celebration and budget.</p></article>
+</div></section>
+<section class="about" id="about"><div class="about-inner"><div><div class="eyebrow">OUR STORY</div><h2 style="font:36px Georgia,serif;color:#173f32" data-en="A gift today. A greener tomorrow." data-ta="இன்று ஒரு பரிசு. நாளை ஒரு பசுமையான உலகம்.">A gift today. A greener tomorrow.</h2><p data-en="At Thulir, we believe gifts can carry love, memories and a little goodness for the planet. We create thoughtful return gifts and customised products for your memorable occasions." data-ta="துளிரில், பரிசுகள் அன்பையும் நினைவுகளையும் இயற்கைக்கான நன்மையையும் கொண்டு செல்லும் என்று நம்புகிறோம். உங்கள் மறக்க முடியாத நிகழ்வுகளுக்காக அழகான ரிட்டர்ன் கிஃப்ட்ஸ் மற்றும் தனிப்பயன் பொருட்களை உருவாக்குகிறோம்.">At Thulir, we believe gifts can carry love, memories and a little goodness for the planet. We create thoughtful return gifts and customised products for your memorable occasions.</p></div><div class="about-box" data-en="“Grow Green, Gift Happiness!”" data-ta="“பசுமையை வளர்ப்போம், மகிழ்ச்சியைப் பரிசளிப்போம்!”">“Grow Green, Gift Happiness!”</div></div></section>
+<section><div class="section-head"><h2 data-en="How to order" data-ta="ஆர்டர் செய்வது எப்படி">How to order</h2><p data-en="A simple way to create a gift that feels personal." data-ta="உங்களுக்கான தனிப்பட்ட பரிசை எளிதாகத் தேர்வு செய்யுங்கள்.">A simple way to create a gift that feels personal.</p></div><div class="steps"><div class="step"><div class="icon">💬</div><h3 data-en="1. Tell us your occasion" data-ta="1. நிகழ்வைச் சொல்லுங்கள்">1. Tell us your occasion</h3><p data-en="Share the occasion, quantity and budget." data-ta="நிகழ்வு, எண்ணிக்கை மற்றும் பட்ஜெட்டை பகிருங்கள்.">Share the occasion, quantity and budget.</p></div><div class="step"><div class="icon">🎨</div><h3 data-en="2. Choose your design" data-ta="2. வடிவமைப்பைத் தேர்வு செய்யுங்கள்">2. Choose your design</h3><p data-en="Select products, colours and personalisation." data-ta="பொருட்கள், நிறங்கள் மற்றும் தனிப்பயனாக்கத்தைத் தேர்வு செய்யுங்கள்.">Select products, colours and personalisation.</p></div><div class="step"><div class="icon">🎁</div><h3 data-en="3. Gift with joy" data-ta="3. மகிழ்ச்சியுடன் பரிசளியுங்கள்">3. Gift with joy</h3><p data-en="We will discuss the quotation and delivery details with you." data-ta="விலை விவரம் மற்றும் டெலிவரி விவரங்களை உங்களுடன் பகிர்வோம்.">We will discuss the quotation and delivery details with you.</p></div></div></section>
+<section class="contact" id="contact"><h2 data-en="Let’s create something thoughtful." data-ta="அழகான நினைவுகளை ஒன்றாக உருவாக்குவோம்.">Let’s create something thoughtful.</h2><p data-en="For prices, bulk orders and custom designs, message Thulir on WhatsApp." data-ta="விலை, மொத்த ஆர்டர் மற்றும் தனிப்பயன் வடிவமைப்புகளுக்கு WhatsApp-ல் தொடர்பு கொள்ளுங்கள்.">For prices, bulk orders and custom designs, message Thulir on WhatsApp.</p><p>📞 +91 93618 20212</p><a class="btn" href="https://wa.me/919361820212?text=Hello%20Thulir%2C%20please%20share%20your%20catalogue." data-en="Chat with Thulir" data-ta="Thulir-ஐ தொடர்பு கொள்ளுங்கள்">Chat with Thulir</a></section>
+</main>
+<footer>© 2026 THULIR • Grow Green, Gift Happiness!<br><span data-en="Thoughtful gifting for meaningful celebrations." data-ta="அர்த்தமுள்ள கொண்டாட்டங்களுக்கான அன்பான பரிசுகள்.">Thoughtful gifting for meaningful celebrations.</span></footer>
+<a class="float" href="https://wa.me/919361820212?text=Hello%20Thulir%2C%20I%20would%20like%20to%20enquire." aria-label="Chat on WhatsApp">WhatsApp</a>
+<script>
+let tamil=false;document.getElementById('language').addEventListener('click',()=>{tamil=!tamil;document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=tamil?el.dataset.ta:el.dataset.en});document.getElementById('language').textContent=tamil?'English':'தமிழ்';document.documentElement.lang=tamil?'ta':'en';});
+</script>
+</body></html>
